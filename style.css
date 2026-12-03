@@ -122,3 +122,13 @@ footer { border-top: 1px solid var(--line); text-align: center; padding: 24px; c
 
 .btn.disabled { opacity: .45; cursor: not-allowed; }
 .btn.disabled:hover { transform: none; border-color: var(--line); color: inherit; }
+
+.project-media.video { display: flex; flex-direction: column; justify-content: center; gap: 10px; background: none; border: 0; min-height: 0; }
+.project-media.video iframe { width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--line); }
+.video-link { font-size: 13px; color: var(--muted); }
+.video-link:hover { color: var(--accent); }
+.exh-photo { margin-bottom: 20px; }
+.exh-photo img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.exh-photo figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); }
+#exhibition .g-exh { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 860px) { #exhibition .g-exh { grid-template-columns: 1fr; } }
