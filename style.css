@@ -132,3 +132,6 @@ footer { border-top: 1px solid var(--line); text-align: center; padding: 24px; c
 .exh-photo figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); }
 #exhibition .g-exh { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 860px) { #exhibition .g-exh { grid-template-columns: 1fr; } }
+
+.project-media.shot { display: block; align-self: center; min-height: 0; }
+.project-media.shot img { display: block; height: auto; }
