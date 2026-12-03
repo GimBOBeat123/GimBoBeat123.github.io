@@ -3,9 +3,9 @@
   --bg2: #12151a;
   --line: #242a33;
   --text: #eceef2;
-  --muted: #8b93a1;
-  --accent: #5be3c4;
-  --accent-ink: #04120e;
+  --muted: #a9b1be;
+  --accent: #ffc83d;
+  --accent-ink: #181100;
   --max: 1180px;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
